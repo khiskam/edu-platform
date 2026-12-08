@@ -1,12 +1,12 @@
 # Backend
 
-REST API для образовательной платформы на Node.js (Express.js) и TypeScript
+The learning platform's REST API, built with Node.js, Express, and TypeScript.
 
-## Переменные окружения
+## Environment variables
 
-Необходимо скопировать файл .env.example в .env (можно сделать, используя команду ниже)
+Copy `.env.example` to `.env`.
 
-При необходимости можно изменить значения переменных
+Adjust the values as needed.
 
 ```
   cp .env.example .env
@@ -14,38 +14,38 @@ REST API для образовательной платформы на Node.js (
 
 ## Docker
 
-Запуск docker-контейнеров в фоновом режиме
+Start the Docker containers in the background.
 
 ```
 docker compose up -d
 ```
 
-Остановка docker-контейнеров
+Stop the Docker containers.
 
 ```
 docker compose stop
 ```
 
-## Установка зависимостей
+## Install dependencies
 
 ```
 yarn
 ```
 
-## Запуск локально
+## Run locally
 
 ```
 yarn dev
 ```
 
-## Сборка и запуск
+## Build and run
 
 ```
 yarn build
 yarn start
 ```
 
-## Запуск тестов
+## Run tests
 
 ```
 yarn test

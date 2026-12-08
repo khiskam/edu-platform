@@ -1,36 +1,36 @@
 # Frontend
 
-Интерфейс для образовательной платформы, написаннойй на React/TypeScript.
+The learning platform's web app, built with React and TypeScript.
 
-## Переменные окружения
+## Environment variables
 
-Необходимо скопировать файл .env.example в .env (можно сделать, используя команду ниже)
+Copy `.env.example` to `.env`.
 
-При необходимости можно изменить значения переменных
+Adjust the values as needed.
 
 ```
   cp .env.example .env
 ```
 
-## Установка зависимостей
+## Install dependencies
 
 ```
 yarn
 ```
 
-## Запуск локально
+## Run locally
 
 ```
 yarn dev
 ```
 
-## Сборка
+## Build
 
 ```
 yarn build
 ```
 
-## Запуск тестов
+## Run tests
 
 ```
 yarn test

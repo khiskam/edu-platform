@@ -1,14 +1,14 @@
 # Edu Platform
 
-Образовательная платформа на React и TypeScript. Ученик выбирает предмет, открывает занятие, выполняет задания и видит свой прогресс. Администратор управляет категориями, занятиями и заданиями.
+A learning platform built with React and TypeScript. Students choose a subject, open a lesson, complete exercises, and track their progress. Administrators manage categories, lessons, and exercises.
 
-Серверная часть использует Express, Prisma и PostgreSQL. Вход и регистрация работают через Firebase Authentication.
+The backend uses Express, Prisma, and PostgreSQL. Firebase Authentication handles sign-in and registration.
 
-![Экран занятия с прогрессом и кнопкой перехода к заданиям](docs/lesson-preview.jpg)
+![Lesson screen showing progress and a button to open the exercises](docs/lesson-preview.jpg)
 
-Экран занятия с демонстрационными данными.
+Lesson screen with sample data.
 
-## Запуск локально
+## Run locally
 
-- [Frontend](./frontend/README.md) — настройка Firebase и запуск интерфейса.
-- [Backend](./backend/README.md) — настройка API и базы данных.
+- [Frontend](./frontend/README.md) — configure Firebase and run the web app.
+- [Backend](./backend/README.md) — set up the API and database.
